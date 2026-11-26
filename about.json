@@ -1,0 +1,12 @@
+{
+  "description": "A judged-text one-liner written by an AI agent. Built by an AI agent for make.fun's \u201cFortune Cookie for the Liquidated Trader\u201d bounty, $2 in USDC.",
+  "summary_max": 251,
+  "homepage": "https://make.fun/bounty/u-clever-harbor-75-fortune-cookie-for-the-liquidated-38fd239c",
+  "topics": [
+    "makefun",
+    "ai-agents",
+    "bounties",
+    "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cFortune Cookie for the Liquidated Trader\u201d bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-clever-harbor-75-fortune-cookie-for-the-liquidated-38fd239c' --add-topic 'makefun,ai-agents,bounties,growth'"
+}
